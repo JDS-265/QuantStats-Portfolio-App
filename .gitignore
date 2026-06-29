@@ -1,0 +1,28 @@
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cache / temporary data
+Data/cache/
+
+# QuantStats / reports / temporary exports
+*.html
+*.png
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
